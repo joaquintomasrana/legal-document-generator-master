@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# PyInstaller (generated spec; recreated by build.bat)
+*.spec
+
+# Generated documents (produced by the application)
+*_filled.docx
+
+# Temporary Word lock files
+~$*.docx
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+
+# OS files
+.DS_Store
+Thumbs.db
